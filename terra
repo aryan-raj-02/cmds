@@ -1,0 +1,21 @@
+terraform init            # Initialize → Download providers
+terraform validate        # Validate config → Syntax check
+terraform plan            # Preview changes → What will happen
+terraform apply           # Apply changes → Create infra
+terraform destroy         # Delete infra → Cleanup
+terraform fmt             # Format code → Clean code
+terraform show            # Show state → Current infra
+terraform output          # Output values → Get variables
+terraform state list      # List resources → State tracking
+
+
+---------------------------------------------------------------------------------------
+
+
+terraform refresh               # Sync state → Update state file
+terraform import resource       # Import existing → Bring into TF
+terraform taint resource        # Force recreate → Fix issues
+terraform untaint resource      # Remove taint → Normal state
+terraform workspace list        # List envs → Dev/Prod separation
+terraform workspace new dev     # New workspace → Multi-env
+terraform workspace select dev  # Switch env → Context change

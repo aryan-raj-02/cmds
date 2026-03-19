@@ -1,0 +1,27 @@
+kubectl get pods                          # List pods → Check running apps
+kubectl get nodes                         # Cluster nodes → Infra view
+kubectl get svc                           # Services → Networking
+kubectl create -f file.yaml               # Create resource → Initial deploy
+kubectl apply -f file.yaml                # Apply changes → Update infra
+kubectl delete -f file.yaml               # Delete resource → Cleanup
+kubectl describe pod pod-name             # Detailed info → Debug issues
+kubectl logs pod-name                     # Logs → Troubleshooting
+kubectl exec -it pod-name -- bash         # Enter pod → Debug container
+kubectl get all                           # Everything → Quick overview
+kubectl rollout status deployment/app     # Deployment status → Check rollout
+kubectl scale deployment app --replicas=3 # Scale app → Handle load
+
+
+---------------------------------------------------------------------------------------------
+
+
+kubectl config view                # Kube config → Cluster details
+kubectl get namespaces             # Namespaces → Isolation
+kubectl create namespace dev       # Create namespace → Env separation
+kubectl top pods                   # Resource usage → Monitoring
+kubectl port-forward pod 8080:80   # Access locally → Debug app
+kubectl edit deployment app        # Edit live → Quick changes
+kubectl rollout undo deployment app# Rollback → Fix issues
+kubectl get events                 # Cluster events → Troubleshooting
+kubectl cordon node                # Mark unschedulable → Maintenance
+kubectl drain node                 # Evict pods → Node maintenance

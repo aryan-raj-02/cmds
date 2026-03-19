@@ -1,0 +1,18 @@
+git clone repo              # Copy repo → Start project
+git status                  # Check changes → Working tree
+git add .                   # Stage changes → Prepare commit
+git commit -m "msg"         # Save changes → Version control
+git push origin main        # Upload → Remote repo
+git pull                    # Get updates → Sync code
+git branch                  # List branches → Branch management
+git checkout branch         # Switch branch → Work on feature
+
+
+----------------------------------------------------------------------------------------
+
+
+git stash                   # Save temp changes → Switch work
+git rebase                  # Clean history → Linear commits
+git reset --hard            # Reset state → Undo changes
+git log                     # Commit history → Track changes
+git diff                    # See changes → Compare code

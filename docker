@@ -1,0 +1,30 @@
+docker --version                  # Check docker installed → Verify setup
+docker pull nginx                # Download image → Get base image
+docker images                    # List images → Check available images
+docker ps                        # Running containers → Active containers
+docker ps -a                     # All containers → Including stopped
+docker run -d -p 80:80 nginx     # Run container → Deploy app
+docker exec -it container bash   # Access container → Debug inside
+docker logs container            # View logs → Troubleshoot
+docker stop container            # Stop container → Graceful stop
+docker start container           # Start container → Restart app
+docker rm container              # Remove container → Cleanup
+docker rmi image                 # Remove image → Free space
+docker build -t myapp .          # Build image → From Dockerfile
+docker tag image repo/image      # Tag image → Prepare for push
+docker push repo/image           # Push image → Store in registry
+
+
+
+-------------------------------------------------------------------------------------------
+
+
+docker inspect container         # Detailed info → Debug config
+docker stats                     # Resource usage → CPU/RAM per container
+docker network ls                # Networks → Container communication
+docker volume ls                 # Volumes → Persistent storage
+docker system prune              # Cleanup → Remove unused data
+docker-compose up -d             # Start multi-container → Apps stack
+docker-compose down              # Stop stack → Cleanup
+docker save image > file.tar     # Export image → Backup
+docker load < file.tar           # Import image → Restore

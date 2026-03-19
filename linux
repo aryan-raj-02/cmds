@@ -1,0 +1,49 @@
+pwd                    # Shows current directory → Helps you know where you are
+ls -l                  # Lists files with details → Check permissions, size
+cd /path               # Change directory → Navigate filesystem
+cp file1 file2         # Copies file → Backup or duplicate
+mv file1 file2         # Move/rename file → Organize or rename
+rm -rf file            # Deletes file/folder → Remove unwanted data (careful ⚠️)
+touch file.txt         # Creates empty file → Quick file creation
+cat file               # Displays file content → Quick view
+nano file              # Simple editor → Easy editing
+vim file               # Advanced editor → Powerful editing in servers
+head -n 10 file        # First 10 lines → Check beginning of logs/files
+tail -f file           # Live log monitoring → Debug apps in real-time
+grep "text" file       # Search text → Find errors/logs
+find / -name file      # Find file → Locate files in system
+chmod 755 file         # Change permissions → Control access
+chown user:group file  # Change ownership → Fix permission issues
+df -h                  # Disk usage → Check space availability
+du -sh folder          # Folder size → Identify large folders
+top / htop             # System usage → CPU/RAM monitoring
+ps aux                 # Running processes → Debug processes
+kill -9 PID            # Force stop process → Kill stuck apps
+systemctl status nginx # Service status → Check if running
+systemctl start nginx  # Start service → Run service
+systemctl enable nginx # Enable on boot → Auto start
+
+
+
+
+
+
+
+
+------------------------------------------------------------------------------
+
+
+
+awk '{print $1}' file          # Extract column → Parse logs/data
+sed 's/old/new/g' file         # Replace text → Bulk editing
+tar -cvf file.tar folder       # Create archive → Backup
+tar -xvf file.tar              # Extract archive → Restore
+zip -r file.zip folder         # Compress → Save space/share
+unzip file.zip                 # Extract zip → Access files
+crontab -e                     # Schedule jobs → Automation
+history                        # Show past commands → Recall commands
+alias ll='ls -la'              # Shortcut → Faster usage
+netstat -tulnp                # Ports info → Debug network
+ss -tulnp                     # Faster netstat → Modern alternative
+scp file user@ip:/path         # Copy over SSH → Remote transfer
+rsync -avz src dest            # Sync files → Efficient transfer
